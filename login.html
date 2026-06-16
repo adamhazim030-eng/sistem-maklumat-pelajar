@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMP - Log Masuk</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Sistem Maklumat Pelajar (SMP)</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Utama</a></li>
+                    <li><a href="daftar.html">Daftar</a></li>
+                    <li><a href="login.html" class="active">Log Masuk</a></li>
+                    <li><a href="carian.html">Carian Pelajar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="form-card">
+            <h2>Log Masuk Pengguna</h2>
+            <div id="status-login" class="message" style="display: none;"></div>
+
+            <form id="loginForm" novalidate>
+                <div class="form-group">
+                    <label for="loginEmail">E-mel:</label>
+                    <input type="email" id="loginEmail" placeholder="eve.holt@reqres.in">
+                    <span class="error-text" id="error-loginEmail"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">Kata Laluan:</label>
+                    <input type="text" id="loginPassword" placeholder="Masukkan kata laluan">
+                    <span class="error-text" id="error-loginPassword"></span>
+                </div>
+
+                <button type="submit" class="btn">Masuk</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ADTEC Kuala Langat. Hak Cipta Terpelihara.</p>
+    </footer>
+
+    <script src="src/app.js"></script>
+</body>
+</html>

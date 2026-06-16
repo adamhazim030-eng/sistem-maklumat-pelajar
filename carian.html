@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMP - Carian Pelajar</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Sistem Maklumat Pelajar (SMP)</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Utama</a></li>
+                    <li><a href="daftar.html">Daftar</a></li>
+                    <li><a href="login.html">Log Masuk</a></li>
+                    <li><a href="carian.html" class="active">Carian Pelajar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Carian Profil Pelajar</h2>
+        <p>Masukkan ID Pelajar (Nombor 1 hingga 50) untuk menarik data profil; 1–10 daripada JSONPlaceholder dan 11–50 daripada pendaftaran tempatan.</p>
+
+        <div class="search-box">
+            <input type="number" id="searchId" placeholder="Masukkan ID Pelajar (Contoh: 2)" min="1" max="50">
+            <button type="button" id="btnSearch" class="btn">Cari</button>
+        </div>
+        <span class="error-text" id="error-search" style="display: block; margin-bottom: 15px;"></span>
+
+        <div id="status-search" class="message" style="display: none;"></div>
+
+        <div id="profile-card" class="profile-card" style="display: none;">
+            <h3><span id="student-name"></span></h3>
+            <p><strong>ID Sistem:</strong> #<span id="student-id"></span></p>
+            <p><strong>E-mel Rasmi:</strong> <span id="student-email"></span></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ADTEC Kuala Langat. Hak Cipta Terpelihara.</p>
+    </footer>
+
+    <script src="src/app.js"></script>
+</body>
+</html>
